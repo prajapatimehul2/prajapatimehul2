@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there 👋
 
-<!--
-**prajapatimehul2/prajapatimehul2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m an AWS Certified Developer
+- 🌱 Love to play with Server
+- 👯 Looking For Project as DevOps Engineer
+- 🤔 Learning More of Docker and Kubernetes
+- 💬 Ask Me anything about AWS 
+- 📫 Reach Me at mehulprajapati8425@gmail.com
+- 😄 Lets Talk about Stock Market!
+- ⚡ Fun Fact: I Love Bodybuilding
+
